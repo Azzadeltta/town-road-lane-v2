@@ -7,6 +7,8 @@
 > **Original mod by mxerf: https://github.com/mxerf/town-road-lane**
 >
 > Licensed GPL-3.0, like the original. Please report problems with Reforged here, not to mxerf.
+>
+> **To mxerf:** I consider every file in this repository yours. You may take any of it, in whole or in part, change it, and publish it as an update to your own mod at any time, without asking me and without crediting me.
 
 A road-marking mod for **Cities: Skylines II**: a marking editor for intersections and roundabouts, plus automatic edge and parking lane markings for ordinary town roads.
 
