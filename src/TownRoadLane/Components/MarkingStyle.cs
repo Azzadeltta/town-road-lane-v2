@@ -47,7 +47,7 @@ namespace TownRoadLane.Components
         /// parking markings vanilla draws them once from each neighbouring lane, so a single
         /// copy of ours looks noticeably dimmer. Vanilla decals are opaque and need one.
         /// </summary>
-/// <summary>Styles that used to need the G87 asset packs. They are no longer offered, but
+        /// <summary>Styles that used to need the G87 asset packs. They are no longer offered, but
         /// lines saved with them still load and are drawn with the nearest vanilla line.</summary>
         public static bool IsRetired(this MarkingStyle style) => style switch
         {
